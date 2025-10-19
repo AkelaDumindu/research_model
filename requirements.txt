@@ -1,0 +1,8 @@
+pandas
+scikit-learn
+joblib
+python-dotenv
+pygithub
+tqdm
+lightgbm
+numpy

@@ -1,0 +1,61 @@
+2025-10-16 00:55:44,702 - [INFO] - Successfully authenticated as GitHub user: AkelaDumindu
+2025-10-16 00:55:44,702 - [INFO] - Starting GitHub Data Collection Script
+2025-10-16 00:55:44,718 - [INFO] - Found 7 repositories to process.
+2025-10-16 00:55:44,718 - [INFO] - --- Starting data collection for: tensorflow/tensorflow ---
+2025-10-16 00:55:46,046 - [INFO] - 'issues.json' already exists for tensorflow/tensorflow. Skipping.
+2025-10-16 00:55:46,046 - [INFO] - 'commits.json' already exists for tensorflow/tensorflow. Skipping.
+2025-10-16 00:55:46,046 - [INFO] - 'contributors.json' already exists for tensorflow/tensorflow. Skipping.
+2025-10-16 00:55:46,046 - [INFO] - 'collaborators.json' already exists for tensorflow/tensorflow. Skipping.
+2025-10-16 00:55:46,046 - [INFO] - 'org_members.json' already exists for tensorflow/tensorflow. Skipping.
+2025-10-16 00:55:46,046 - [INFO] - --- Finished data collection for: tensorflow/tensorflow ---
+2025-10-16 00:55:46,046 - [INFO] - --- Starting data collection for: microsoft/vscode ---
+2025-10-16 00:55:47,177 - [INFO] - 'issues.json' already exists for microsoft/vscode. Skipping.
+2025-10-16 00:55:47,177 - [INFO] - 'commits.json' already exists for microsoft/vscode. Skipping.
+2025-10-16 00:55:47,177 - [INFO] - 'contributors.json' already exists for microsoft/vscode. Skipping.
+2025-10-16 00:55:47,177 - [INFO] - 'collaborators.json' already exists for microsoft/vscode. Skipping.
+2025-10-16 00:55:47,177 - [INFO] - 'org_members.json' already exists for microsoft/vscode. Skipping.
+2025-10-16 00:55:47,177 - [INFO] - --- Finished data collection for: microsoft/vscode ---
+2025-10-16 00:55:47,177 - [INFO] - --- Starting data collection for: facebook/react ---
+2025-10-16 00:55:48,438 - [INFO] - 'issues.json' already exists for facebook/react. Skipping.
+2025-10-16 00:55:48,438 - [INFO] - 'commits.json' already exists for facebook/react. Skipping.
+2025-10-16 00:55:48,451 - [INFO] - 'contributors.json' already exists for facebook/react. Skipping.
+2025-10-16 00:55:48,451 - [INFO] - 'collaborators.json' already exists for facebook/react. Skipping.
+2025-10-16 00:55:48,451 - [INFO] - 'org_members.json' already exists for facebook/react. Skipping.
+2025-10-16 00:55:48,451 - [INFO] - --- Finished data collection for: facebook/react ---
+2025-10-16 00:55:48,451 - [INFO] - --- Starting data collection for: pytorch/pytorch ---
+2025-10-16 00:55:49,215 - [INFO] - 'issues.json' already exists for pytorch/pytorch. Skipping.
+2025-10-16 00:55:49,231 - [INFO] - 'commits.json' already exists for pytorch/pytorch. Skipping.
+2025-10-16 00:55:49,231 - [INFO] - 'contributors.json' already exists for pytorch/pytorch. Skipping.
+2025-10-16 00:55:49,231 - [INFO] - 'collaborators.json' already exists for pytorch/pytorch. Skipping.
+2025-10-16 00:55:49,231 - [INFO] - 'org_members.json' already exists for pytorch/pytorch. Skipping.
+2025-10-16 00:55:49,231 - [INFO] - --- Finished data collection for: pytorch/pytorch ---
+2025-10-16 00:55:49,231 - [INFO] - --- Starting data collection for: flutter/flutter ---
+2025-10-16 00:55:50,029 - [INFO] - 'issues.json' already exists for flutter/flutter. Skipping.
+2025-10-16 00:55:50,029 - [INFO] - 'commits.json' already exists for flutter/flutter. Skipping.
+2025-10-16 00:55:50,029 - [INFO] - 'contributors.json' already exists for flutter/flutter. Skipping.
+2025-10-16 00:55:50,029 - [INFO] - 'collaborators.json' already exists for flutter/flutter. Skipping.
+2025-10-16 00:55:50,029 - [INFO] - 'org_members.json' already exists for flutter/flutter. Skipping.
+2025-10-16 00:55:50,029 - [INFO] - --- Finished data collection for: flutter/flutter ---
+2025-10-16 00:55:50,029 - [INFO] - --- Starting data collection for: fastlane/fastlane ---
+2025-10-16 00:55:50,862 - [INFO] - 'issues.json' already exists for fastlane/fastlane. Skipping.
+2025-10-16 00:55:50,862 - [INFO] - 'commits.json' already exists for fastlane/fastlane. Skipping.
+2025-10-16 00:55:50,862 - [INFO] - 'contributors.json' already exists for fastlane/fastlane. Skipping.
+2025-10-16 00:55:50,862 - [INFO] - 'collaborators.json' already exists for fastlane/fastlane. Skipping.
+2025-10-16 00:55:50,862 - [INFO] - 'org_members.json' already exists for fastlane/fastlane. Skipping.
+2025-10-16 00:55:50,862 - [INFO] - --- Finished data collection for: fastlane/fastlane ---
+2025-10-16 00:55:50,862 - [INFO] - --- Starting data collection for: ansible/ansible ---
+2025-10-16 00:55:51,713 - [INFO] - Fetching issues for ansible/ansible...
+2025-10-16 01:01:13,596 - [INFO] - Reached limit of 200 for issues.
+2025-10-16 01:01:13,596 - [INFO] - Saved 74 items to 'issues.json' for ansible/ansible.
+2025-10-16 01:01:13,603 - [INFO] - Fetching commits for ansible/ansible...
+2025-10-16 01:03:47,441 - [INFO] - Reached limit of 200 for commits.
+2025-10-16 01:03:47,456 - [INFO] - Saved 200 items to 'commits.json' for ansible/ansible.
+2025-10-16 01:03:47,456 - [INFO] - Fetching contributors for ansible/ansible...
+2025-10-16 01:08:47,070 - [INFO] - Saved 374 items to 'contributors.json' for ansible/ansible.
+2025-10-16 01:08:47,072 - [INFO] - Fetching collaborators for ansible/ansible...
+2025-10-16 01:08:48,121 - [ERROR] - Could not fully fetch collaborators for ansible/ansible. Error: Must have push access to view repository collaborators.: 403 {"message": "Must have push access to view repository collaborators.", "documentation_url": "https://docs.github.com/rest/collaborators/collaborators#list-repository-collaborators", "status": "403"}
+2025-10-16 01:08:48,121 - [INFO] - Saved 0 items to 'collaborators.json' for ansible/ansible.
+2025-10-16 01:08:48,121 - [INFO] - Fetching org_members for ansible/ansible...
+2025-10-16 01:08:48,686 - [ERROR] - Could not fully fetch org_members for ansible/ansible. Error: 404 {"message": "Not Found", "documentation_url": "https://docs.github.com/rest", "status": "404"}
+2025-10-16 01:08:48,686 - [INFO] - Saved 0 items to 'org_members.json' for ansible/ansible.
+2025-10-16 01:08:48,687 - [INFO] - --- Finished data collection for: ansible/ansible ---
